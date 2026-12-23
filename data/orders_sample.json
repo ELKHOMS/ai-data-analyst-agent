@@ -1,0 +1,1802 @@
+[
+ {
+  "Order ID":"ORD-100040",
+  "Order Date":"2023-12-16",
+  "Region":"Alexandria",
+  "Product":"Sneakers",
+  "Quantity":2,
+  "Revenue":3287.5
+ },
+ {
+  "Order ID":"ORD-100008",
+  "Order Date":"2023-06-29",
+  "Region":"Alexandria",
+  "Product":"Headphones",
+  "Quantity":1,
+  "Revenue":923.94
+ },
+ {
+  "Order ID":"ORD-100069",
+  "Order Date":"2023-12-17",
+  "Region":"giza",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":10267.63
+ },
+ {
+  "Order ID":"ORD-100038",
+  "Order Date":"2023-03-29",
+  "Region":"delta",
+  "Product":"Vacuum Cleaner",
+  "Quantity":5,
+  "Revenue":24479.8
+ },
+ {
+  "Order ID":"ORD-100078",
+  "Order Date":"2023-10-21",
+  "Region":null,
+  "Product":"Sneakers",
+  "Quantity":4,
+  "Revenue":6754.4
+ },
+ {
+  "Order ID":"ORD-100167",
+  "Order Date":"2024-04-17",
+  "Region":"Cairo",
+  "Product":"Backpack",
+  "Quantity":1,
+  "Revenue":929.9
+ },
+ {
+  "Order ID":"ORD-100126",
+  "Order Date":"2024-09-15",
+  "Region":" Upper Egypt ",
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":5093.45
+ },
+ {
+  "Order ID":"ORD-100126",
+  "Order Date":"2024-09-15",
+  "Region":" Upper Egypt ",
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":5093.45
+ },
+ {
+  "Order ID":"ORD-100159",
+  "Order Date":"2023-03-31",
+  "Region":"Upper Egypt",
+  "Product":"Backpack",
+  "Quantity":1,
+  "Revenue":879.61
+ },
+ {
+  "Order ID":"ORD-100142",
+  "Order Date":"2024-11-20",
+  "Region":" Alexandria ",
+  "Product":"Hair Dryer",
+  "Quantity":1,
+  "Revenue":1203.39
+ },
+ {
+  "Order ID":"ORD-100115",
+  "Order Date":"2023-01-29",
+  "Region":"Cairo",
+  "Product":"Smartwatch",
+  "Quantity":1,
+  "Revenue":3131.39
+ },
+ {
+  "Order ID":"ORD-100115",
+  "Order Date":"2023-01-29",
+  "Region":"Cairo",
+  "Product":"Smartwatch",
+  "Quantity":1,
+  "Revenue":3131.39
+ },
+ {
+  "Order ID":"ORD-100047",
+  "Order Date":"2023-10-17",
+  "Region":"Cairo",
+  "Product":"Blender",
+  "Quantity":3,
+  "Revenue":4334.21
+ },
+ {
+  "Order ID":"ORD-100063",
+  "Order Date":"2024-09-09",
+  "Region":"Cairo",
+  "Product":"Sneakers",
+  "Quantity":1,
+  "Revenue":1442.23
+ },
+ {
+  "Order ID":"ORD-100093",
+  "Order Date":"2023-01-08",
+  "Region":"Upper Egypt",
+  "Product":"Headphones",
+  "Quantity":1,
+  "Revenue":1126.16
+ },
+ {
+  "Order ID":"ORD-100186",
+  "Order Date":"2023-12-29",
+  "Region":null,
+  "Product":"Backpack",
+  "Quantity":1,
+  "Revenue":893.62
+ },
+ {
+  "Order ID":"ORD-100117",
+  "Order Date":"2023-01-17",
+  "Region":"Alexandria",
+  "Product":"Smartphone",
+  "Quantity":2,
+  "Revenue":18796.86
+ },
+ {
+  "Order ID":"ORD-100152",
+  "Order Date":"2024-02-06",
+  "Region":"Cairo",
+  "Product":"Perfume",
+  "Quantity":2,
+  "Revenue":2579.17
+ },
+ {
+  "Order ID":"ORD-100155",
+  "Order Date":"2023-11-29",
+  "Region":"cairo",
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":4415.05
+ },
+ {
+  "Order ID":"ORD-100102",
+  "Order Date":"2024-10-31",
+  "Region":"Delta",
+  "Product":"Smartwatch",
+  "Quantity":1,
+  "Revenue":4176.45
+ },
+ {
+  "Order ID":"ORD-100129",
+  "Order Date":"2024-07-18",
+  "Region":"Upper Egypt",
+  "Product":"Laptop",
+  "Quantity":3,
+  "Revenue":66076.38
+ },
+ {
+  "Order ID":"ORD-100054",
+  "Order Date":"2024-06-15",
+  "Region":"Alexandria",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":22919.82
+ },
+ {
+  "Order ID":"ORD-100014",
+  "Order Date":"2023-11-12",
+  "Region":"Upper Egypt",
+  "Product":"Jacket",
+  "Quantity":1,
+  "Revenue":1913.75
+ },
+ {
+  "Order ID":"ORD-100162",
+  "Order Date":"2023-08-17",
+  "Region":null,
+  "Product":"Backpack",
+  "Quantity":1,
+  "Revenue":949.29
+ },
+ {
+  "Order ID":"ORD-100189",
+  "Order Date":"2024-03-10",
+  "Region":"Giza",
+  "Product":"Laptop",
+  "Quantity":4,
+  "Revenue":74724.18
+ },
+ {
+  "Order ID":"ORD-100080",
+  "Order Date":"2023-04-17",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2230.58
+ },
+ {
+  "Order ID":"ORD-100100",
+  "Order Date":"2024-09-19",
+  "Region":"alexandria",
+  "Product":"Backpack",
+  "Quantity":6,
+  "Revenue":5862.66
+ },
+ {
+  "Order ID":"ORD-100195",
+  "Order Date":"2024-01-23",
+  "Region":"upper egypt",
+  "Product":"Smartwatch",
+  "Quantity":1,
+  "Revenue":3151.99
+ },
+ {
+  "Order ID":"ORD-100032",
+  "Order Date":"2024-04-18",
+  "Region":null,
+  "Product":"Vacuum Cleaner",
+  "Quantity":3,
+  "Revenue":15797.64
+ },
+ {
+  "Order ID":"ORD-100060",
+  "Order Date":"2023-04-28",
+  "Region":"Alexandria",
+  "Product":"Blender",
+  "Quantity":5,
+  "Revenue":9733.85
+ },
+ {
+  "Order ID":"ORD-100056",
+  "Order Date":"2023-11-15",
+  "Region":"CAIRO",
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1474.59
+ },
+ {
+  "Order ID":"ORD-100011",
+  "Order Date":"2024-08-11",
+  "Region":"Alexandria",
+  "Product":"Jacket",
+  "Quantity":3,
+  "Revenue":5659.62
+ },
+ {
+  "Order ID":"ORD-100033",
+  "Order Date":"2024-06-02",
+  "Region":"Cairo",
+  "Product":"Hair Dryer",
+  "Quantity":3,
+  "Revenue":3328.32
+ },
+ {
+  "Order ID":"ORD-100130",
+  "Order Date":"2023-06-16",
+  "Region":"cairo",
+  "Product":"Headphones",
+  "Quantity":4,
+  "Revenue":4989.6
+ },
+ {
+  "Order ID":"ORD-100140",
+  "Order Date":"2023-09-07",
+  "Region":"alexandria",
+  "Product":"Laptop",
+  "Quantity":80,
+  "Revenue":1732884.8
+ },
+ {
+  "Order ID":"ORD-100196",
+  "Order Date":"2024-10-23",
+  "Region":"Giza",
+  "Product":"Backpack",
+  "Quantity":4,
+  "Revenue":3088.53
+ },
+ {
+  "Order ID":"ORD-100091",
+  "Order Date":"2024-06-12",
+  "Region":"Cairo",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":26070.28
+ },
+ {
+  "Order ID":"ORD-100163",
+  "Order Date":"2024-10-18",
+  "Region":"Delta",
+  "Product":"Blender",
+  "Quantity":1,
+  "Revenue":1857.99
+ },
+ {
+  "Order ID":"ORD-100197",
+  "Order Date":"2023-11-01",
+  "Region":"Cairo",
+  "Product":"Laptop",
+  "Quantity":5,
+  "Revenue":114860.27
+ },
+ {
+  "Order ID":"ORD-100145",
+  "Order Date":"2023-08-24",
+  "Region":"Giza",
+  "Product":"Jacket",
+  "Quantity":1,
+  "Revenue":1630.73
+ },
+ {
+  "Order ID":"ORD-100154",
+  "Order Date":"2024-05-18",
+  "Region":" Cairo ",
+  "Product":"Laptop",
+  "Quantity":3,
+  "Revenue":70394.25
+ },
+ {
+  "Order ID":"ORD-100090",
+  "Order Date":"2023-01-28",
+  "Region":"delta",
+  "Product":"Perfume",
+  "Quantity":3,
+  "Revenue":3997.24
+ },
+ {
+  "Order ID":"ORD-100178",
+  "Order Date":"2023-03-10",
+  "Region":"Delta",
+  "Product":"Vacuum Cleaner",
+  "Quantity":5,
+  "Revenue":24932.55
+ },
+ {
+  "Order ID":"ORD-100076",
+  "Order Date":"2024-02-28",
+  "Region":"Upper Egypt",
+  "Product":"Vacuum Cleaner",
+  "Quantity":40,
+  "Revenue":226117.2
+ },
+ {
+  "Order ID":"ORD-100025",
+  "Order Date":"2023-10-31",
+  "Region":"GIZA",
+  "Product":"Sneakers",
+  "Quantity":80,
+  "Revenue":117673.6
+ },
+ {
+  "Order ID":"ORD-100101",
+  "Order Date":"2023-12-05",
+  "Region":"Giza",
+  "Product":"Smartwatch",
+  "Quantity":2,
+  "Revenue":7500.92
+ },
+ {
+  "Order ID":"ORD-100104",
+  "Order Date":"2023-09-10",
+  "Region":"Cairo",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":18388.67
+ },
+ {
+  "Order ID":"ORD-100172",
+  "Order Date":"2024-09-22",
+  "Region":"ALEXANDRIA",
+  "Product":"Perfume",
+  "Quantity":3,
+  "Revenue":4550.37
+ },
+ {
+  "Order ID":"ORD-100082",
+  "Order Date":"2024-01-28",
+  "Region":"alexandria",
+  "Product":"Headphones",
+  "Quantity":5,
+  "Revenue":5673.15
+ },
+ {
+  "Order ID":"ORD-100147",
+  "Order Date":"2023-12-14",
+  "Region":"Cairo",
+  "Product":"Air Fryer",
+  "Quantity":4,
+  "Revenue":13030.96
+ },
+ {
+  "Order ID":"ORD-100150",
+  "Order Date":"2023-02-05",
+  "Region":"ALEXANDRIA",
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1361.34
+ },
+ {
+  "Order ID":"ORD-100135",
+  "Order Date":"2023-04-08",
+  "Region":"Alexandria",
+  "Product":"Vacuum Cleaner",
+  "Quantity":3,
+  "Revenue":16766.46
+ },
+ {
+  "Order ID":"ORD-100170",
+  "Order Date":"2024-05-26",
+  "Region":"Upper Egypt",
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2231.73
+ },
+ {
+  "Order ID":"ORD-100127",
+  "Order Date":"2023-05-25",
+  "Region":"Giza",
+  "Product":"Sneakers",
+  "Quantity":2,
+  "Revenue":2940.84
+ },
+ {
+  "Order ID":"ORD-100199",
+  "Order Date":"2023-06-23",
+  "Region":"UPPER EGYPT",
+  "Product":"Hair Dryer",
+  "Quantity":1,
+  "Revenue":939.39
+ },
+ {
+  "Order ID":"ORD-100029",
+  "Order Date":"2024-08-10",
+  "Region":"Giza",
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":4556.35
+ },
+ {
+  "Order ID":"ORD-100034",
+  "Order Date":"2023-04-19",
+  "Region":"GIZA",
+  "Product":"Smartwatch",
+  "Quantity":4,
+  "Revenue":15475.6
+ },
+ {
+  "Order ID":"ORD-100172",
+  "Order Date":"2024-09-22",
+  "Region":"ALEXANDRIA",
+  "Product":"Perfume",
+  "Quantity":3,
+  "Revenue":4550.37
+ },
+ {
+  "Order ID":"ORD-100169",
+  "Order Date":"2024-05-21",
+  "Region":" Cairo ",
+  "Product":"Sneakers",
+  "Quantity":2,
+  "Revenue":3337.14
+ },
+ {
+  "Order ID":"ORD-100051",
+  "Order Date":"2023-04-22",
+  "Region":"Cairo",
+  "Product":"Laptop",
+  "Quantity":3,
+  "Revenue":79016.01
+ },
+ {
+  "Order ID":"ORD-100177",
+  "Order Date":"2023-02-01",
+  "Region":"Alexandria",
+  "Product":"Blender",
+  "Quantity":1,
+  "Revenue":1891.55
+ },
+ {
+  "Order ID":"ORD-100042",
+  "Order Date":"2024-05-21",
+  "Region":"Cairo",
+  "Product":"Blender",
+  "Quantity":1,
+  "Revenue":1626.97
+ },
+ {
+  "Order ID":"ORD-100027",
+  "Order Date":"2024-02-11",
+  "Region":"Delta",
+  "Product":"Headphones",
+  "Quantity":1,
+  "Revenue":1175.73
+ },
+ {
+  "Order ID":"ORD-100120",
+  "Order Date":"2024-10-18",
+  "Region":"Upper Egypt",
+  "Product":"Smartwatch",
+  "Quantity":2,
+  "Revenue":7538.64
+ },
+ {
+  "Order ID":"ORD-100193",
+  "Order Date":"2023-04-09",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":3,
+  "Revenue":2918.59
+ },
+ {
+  "Order ID":"ORD-100048",
+  "Order Date":"2023-09-06",
+  "Region":"Delta",
+  "Product":"Smartwatch",
+  "Quantity":2,
+  "Revenue":7369.88
+ },
+ {
+  "Order ID":"ORD-100005",
+  "Order Date":"2024-03-21",
+  "Region":"Cairo",
+  "Product":"Smartphone",
+  "Quantity":2,
+  "Revenue":18101.52
+ },
+ {
+  "Order ID":"ORD-100173",
+  "Order Date":"2024-12-01",
+  "Region":"Alexandria",
+  "Product":"Vacuum Cleaner",
+  "Quantity":4,
+  "Revenue":19752.36
+ },
+ {
+  "Order ID":"ORD-100013",
+  "Order Date":"2023-02-20",
+  "Region":"Giza",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":8259.46
+ },
+ {
+  "Order ID":"ORD-100055",
+  "Order Date":"2024-01-06",
+  "Region":"Delta",
+  "Product":"Jacket",
+  "Quantity":2,
+  "Revenue":4144.09
+ },
+ {
+  "Order ID":"ORD-100194",
+  "Order Date":"2023-08-17",
+  "Region":" Alexandria ",
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1331.65
+ },
+ {
+  "Order ID":"ORD-100110",
+  "Order Date":"2024-10-02",
+  "Region":null,
+  "Product":"Backpack",
+  "Quantity":4,
+  "Revenue":3772.28
+ },
+ {
+  "Order ID":"ORD-100073",
+  "Order Date":"2023-05-09",
+  "Region":" Cairo ",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":21904.58
+ },
+ {
+  "Order ID":"ORD-100022",
+  "Order Date":"2023-12-10",
+  "Region":"CAIRO",
+  "Product":"Smartwatch",
+  "Quantity":3,
+  "Revenue":11834.22
+ },
+ {
+  "Order ID":"ORD-100194",
+  "Order Date":"2023-08-17",
+  "Region":" Alexandria ",
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1331.65
+ },
+ {
+  "Order ID":"ORD-100187",
+  "Order Date":"2023-07-27",
+  "Region":"Cairo",
+  "Product":"Smartwatch",
+  "Quantity":5,
+  "Revenue":19177.75
+ },
+ {
+  "Order ID":"ORD-100160",
+  "Order Date":"2024-11-15",
+  "Region":"delta",
+  "Product":"Jacket",
+  "Quantity":4,
+  "Revenue":7922.92
+ },
+ {
+  "Order ID":"ORD-100046",
+  "Order Date":"2024-08-08",
+  "Region":" Cairo ",
+  "Product":"Blender",
+  "Quantity":3,
+  "Revenue":4709.77
+ },
+ {
+  "Order ID":"ORD-100108",
+  "Order Date":"2023-12-09",
+  "Region":"Giza",
+  "Product":"Air Fryer",
+  "Quantity":4,
+  "Revenue":11437.6
+ },
+ {
+  "Order ID":"ORD-100127",
+  "Order Date":"2023-05-25",
+  "Region":"Giza",
+  "Product":"Sneakers",
+  "Quantity":2,
+  "Revenue":2940.84
+ },
+ {
+  "Order ID":"ORD-100157",
+  "Order Date":"2024-04-25",
+  "Region":"Upper Egypt",
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":5304.64
+ },
+ {
+  "Order ID":"ORD-100086",
+  "Order Date":"2024-09-10",
+  "Region":"CAIRO",
+  "Product":"Smartphone",
+  "Quantity":5,
+  "Revenue":52006.9
+ },
+ {
+  "Order ID":"ORD-100070",
+  "Order Date":"2024-05-04",
+  "Region":"CAIRO",
+  "Product":"Blender",
+  "Quantity":1,
+  "Revenue":1633.88
+ },
+ {
+  "Order ID":"ORD-100016",
+  "Order Date":"2024-08-01",
+  "Region":"Cairo",
+  "Product":"Smartphone",
+  "Quantity":4,
+  "Revenue":37241.6
+ },
+ {
+  "Order ID":"ORD-100158",
+  "Order Date":"2023-05-18",
+  "Region":"Alexandria",
+  "Product":"Air Fryer",
+  "Quantity":7,
+  "Revenue":22779.89
+ },
+ {
+  "Order ID":"ORD-100057",
+  "Order Date":"2024-07-05",
+  "Region":"Alexandria",
+  "Product":"Laptop",
+  "Quantity":6,
+  "Revenue":134888.17
+ },
+ {
+  "Order ID":"ORD-100156",
+  "Order Date":"2023-11-21",
+  "Region":"Giza",
+  "Product":"Backpack",
+  "Quantity":2,
+  "Revenue":1466.05
+ },
+ {
+  "Order ID":"ORD-100141",
+  "Order Date":"2024-10-13",
+  "Region":"ALEXANDRIA",
+  "Product":"Jacket",
+  "Quantity":3,
+  "Revenue":4995.27
+ },
+ {
+  "Order ID":"ORD-100103",
+  "Order Date":"2024-03-07",
+  "Region":"Giza",
+  "Product":"Smartwatch",
+  "Quantity":2,
+  "Revenue":7047.46
+ },
+ {
+  "Order ID":"ORD-100031",
+  "Order Date":"2023-07-14",
+  "Region":"Cairo",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":24400.69
+ },
+ {
+  "Order ID":"ORD-100143",
+  "Order Date":"2024-03-16",
+  "Region":"Cairo",
+  "Product":"Headphones",
+  "Quantity":1,
+  "Revenue":1154.15
+ },
+ {
+  "Order ID":"ORD-100066",
+  "Order Date":"2023-01-18",
+  "Region":"CAIRO",
+  "Product":"Vacuum Cleaner",
+  "Quantity":2,
+  "Revenue":10253.22
+ },
+ {
+  "Order ID":"ORD-100059",
+  "Order Date":"2023-03-10",
+  "Region":"Alexandria",
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1151.07
+ },
+ {
+  "Order ID":"ORD-100068",
+  "Order Date":"2024-05-21",
+  "Region":"Cairo",
+  "Product":"Sneakers",
+  "Quantity":1,
+  "Revenue":1330.18
+ },
+ {
+  "Order ID":"ORD-100065",
+  "Order Date":"2024-12-27",
+  "Region":"Alexandria",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":20695.27
+ },
+ {
+  "Order ID":"ORD-100134",
+  "Order Date":"2024-12-30",
+  "Region":"Alexandria",
+  "Product":"Hair Dryer",
+  "Quantity":1,
+  "Revenue":1019.41
+ },
+ {
+  "Order ID":"ORD-100037",
+  "Order Date":"2024-07-07",
+  "Region":"Alexandria",
+  "Product":"Hair Dryer",
+  "Quantity":1,
+  "Revenue":1061.56
+ },
+ {
+  "Order ID":"ORD-100148",
+  "Order Date":"2023-11-15",
+  "Region":" Cairo ",
+  "Product":"Smartwatch",
+  "Quantity":5,
+  "Revenue":16612.53
+ },
+ {
+  "Order ID":"ORD-100089",
+  "Order Date":"2023-08-29",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":4,
+  "Revenue":5105.12
+ },
+ {
+  "Order ID":"ORD-100052",
+  "Order Date":"2023-09-07",
+  "Region":"Upper Egypt",
+  "Product":"Headphones",
+  "Quantity":3,
+  "Revenue":3207.26
+ },
+ {
+  "Order ID":"ORD-100122",
+  "Order Date":"2023-04-07",
+  "Region":null,
+  "Product":"Sneakers",
+  "Quantity":3,
+  "Revenue":3941.0
+ },
+ {
+  "Order ID":"ORD-100098",
+  "Order Date":"2024-03-11",
+  "Region":"Alexandria",
+  "Product":"Backpack",
+  "Quantity":7,
+  "Revenue":5777.59
+ },
+ {
+  "Order ID":"ORD-100003",
+  "Order Date":"2023-05-29",
+  "Region":" Giza ",
+  "Product":"Blender",
+  "Quantity":1,
+  "Revenue":1619.26
+ },
+ {
+  "Order ID":"ORD-100165",
+  "Order Date":"2023-08-01",
+  "Region":"GIZA",
+  "Product":"Laptop",
+  "Quantity":5,
+  "Revenue":100798.74
+ },
+ {
+  "Order ID":"ORD-100049",
+  "Order Date":"2024-08-31",
+  "Region":"Upper Egypt",
+  "Product":"Sneakers",
+  "Quantity":40,
+  "Revenue":58638.4
+ },
+ {
+  "Order ID":"ORD-100183",
+  "Order Date":"2024-12-04",
+  "Region":"Upper Egypt",
+  "Product":"Perfume",
+  "Quantity":2,
+  "Revenue":2757.85
+ },
+ {
+  "Order ID":"ORD-100105",
+  "Order Date":"2024-02-01",
+  "Region":"Giza",
+  "Product":"Air Fryer",
+  "Quantity":1,
+  "Revenue":2974.78
+ },
+ {
+  "Order ID":"ORD-100166",
+  "Order Date":"2023-10-31",
+  "Region":null,
+  "Product":"Smartwatch",
+  "Quantity":3,
+  "Revenue":12255.06
+ },
+ {
+  "Order ID":"ORD-100061",
+  "Order Date":"2023-01-21",
+  "Region":"Upper Egypt",
+  "Product":"Backpack",
+  "Quantity":1,
+  "Revenue":925.72
+ },
+ {
+  "Order ID":"ORD-100081",
+  "Order Date":"2023-12-01",
+  "Region":null,
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":5255.28
+ },
+ {
+  "Order ID":"ORD-100101",
+  "Order Date":"2023-12-05",
+  "Region":"Giza",
+  "Product":"Smartwatch",
+  "Quantity":2,
+  "Revenue":7500.92
+ },
+ {
+  "Order ID":"ORD-100097",
+  "Order Date":"2024-07-14",
+  "Region":"UPPER EGYPT",
+  "Product":"Backpack",
+  "Quantity":2,
+  "Revenue":1688.4
+ },
+ {
+  "Order ID":"ORD-100133",
+  "Order Date":"2023-09-18",
+  "Region":"Cairo",
+  "Product":"Blender",
+  "Quantity":2,
+  "Revenue":2898.09
+ },
+ {
+  "Order ID":"ORD-100171",
+  "Order Date":"2024-11-12",
+  "Region":" Delta ",
+  "Product":"Smartphone",
+  "Quantity":3,
+  "Revenue":28732.56
+ },
+ {
+  "Order ID":"ORD-100106",
+  "Order Date":"2024-05-13",
+  "Region":"cairo",
+  "Product":"Sneakers",
+  "Quantity":1,
+  "Revenue":1499.44
+ },
+ {
+  "Order ID":"ORD-100036",
+  "Order Date":"2023-01-23",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2303.58
+ },
+ {
+  "Order ID":"ORD-100079",
+  "Order Date":"2024-04-17",
+  "Region":"Delta",
+  "Product":"Vacuum Cleaner",
+  "Quantity":3,
+  "Revenue":14401.11
+ },
+ {
+  "Order ID":"ORD-100144",
+  "Order Date":"2023-10-30",
+  "Region":"Upper Egypt",
+  "Product":"Blender",
+  "Quantity":5,
+  "Revenue":8797.2
+ },
+ {
+  "Order ID":"ORD-100012",
+  "Order Date":"2024-06-08",
+  "Region":"Cairo",
+  "Product":"Smartphone",
+  "Quantity":2,
+  "Revenue":19766.06
+ },
+ {
+  "Order ID":"ORD-100161",
+  "Order Date":"2024-06-23",
+  "Region":"Cairo",
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2294.88
+ },
+ {
+  "Order ID":"ORD-100080",
+  "Order Date":"2023-04-17",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2230.58
+ },
+ {
+  "Order ID":"ORD-100071",
+  "Order Date":"2023-01-11",
+  "Region":"cairo",
+  "Product":"Air Fryer",
+  "Quantity":1,
+  "Revenue":3202.19
+ },
+ {
+  "Order ID":"ORD-100119",
+  "Order Date":"2023-05-22",
+  "Region":"cairo",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":8218.43
+ },
+ {
+  "Order ID":"ORD-100095",
+  "Order Date":"2023-07-19",
+  "Region":"upper egypt",
+  "Product":"Hair Dryer",
+  "Quantity":1,
+  "Revenue":1119.46
+ },
+ {
+  "Order ID":"ORD-100182",
+  "Order Date":"2023-10-20",
+  "Region":" Alexandria ",
+  "Product":"Backpack",
+  "Quantity":2,
+  "Revenue":1666.76
+ },
+ {
+  "Order ID":"ORD-100035",
+  "Order Date":"2024-12-14",
+  "Region":"GIZA",
+  "Product":"Perfume",
+  "Quantity":2,
+  "Revenue":2817.98
+ },
+ {
+  "Order ID":"ORD-100109",
+  "Order Date":"2024-02-26",
+  "Region":"Cairo",
+  "Product":"Headphones",
+  "Quantity":3,
+  "Revenue":3679.68
+ },
+ {
+  "Order ID":"ORD-100072",
+  "Order Date":"2024-05-14",
+  "Region":"cairo",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":22717.85
+ },
+ {
+  "Order ID":"ORD-100077",
+  "Order Date":"2023-08-10",
+  "Region":"CAIRO",
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1295.76
+ },
+ {
+  "Order ID":"ORD-100045",
+  "Order Date":"2023-06-12",
+  "Region":"Alexandria",
+  "Product":"Jacket",
+  "Quantity":2,
+  "Revenue":4552.56
+ },
+ {
+  "Order ID":"ORD-100184",
+  "Order Date":"2024-08-16",
+  "Region":null,
+  "Product":"Air Fryer",
+  "Quantity":1,
+  "Revenue":3280.55
+ },
+ {
+  "Order ID":"ORD-100112",
+  "Order Date":"2023-07-06",
+  "Region":"CAIRO",
+  "Product":"Backpack",
+  "Quantity":4,
+  "Revenue":3607.92
+ },
+ {
+  "Order ID":"ORD-100118",
+  "Order Date":"2024-09-16",
+  "Region":"upper egypt",
+  "Product":"Smartwatch",
+  "Quantity":3,
+  "Revenue":11685.66
+ },
+ {
+  "Order ID":"ORD-100116",
+  "Order Date":"2023-08-20",
+  "Region":"Alexandria",
+  "Product":"Smartphone",
+  "Quantity":4,
+  "Revenue":37331.28
+ },
+ {
+  "Order ID":"ORD-100039",
+  "Order Date":"2023-08-04",
+  "Region":"delta",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":19589.65
+ },
+ {
+  "Order ID":"ORD-100001",
+  "Order Date":"2023-03-24",
+  "Region":"Cairo",
+  "Product":"Headphones",
+  "Quantity":3,
+  "Revenue":3354.32
+ },
+ {
+  "Order ID":"ORD-100084",
+  "Order Date":"2024-04-25",
+  "Region":"Upper Egypt",
+  "Product":"Headphones",
+  "Quantity":3,
+  "Revenue":3431.94
+ },
+ {
+  "Order ID":"ORD-100187",
+  "Order Date":"2023-07-27",
+  "Region":"Cairo",
+  "Product":"Smartwatch",
+  "Quantity":5,
+  "Revenue":19177.75
+ },
+ {
+  "Order ID":"ORD-100009",
+  "Order Date":"2024-09-08",
+  "Region":"Giza",
+  "Product":"Laptop",
+  "Quantity":2,
+  "Revenue":44947.52
+ },
+ {
+  "Order ID":"ORD-100176",
+  "Order Date":"2023-10-20",
+  "Region":"Giza",
+  "Product":"Backpack",
+  "Quantity":1,
+  "Revenue":805.4
+ },
+ {
+  "Order ID":"ORD-100151",
+  "Order Date":"2024-11-07",
+  "Region":"UPPER EGYPT",
+  "Product":"Blender",
+  "Quantity":4,
+  "Revenue":7171.2
+ },
+ {
+  "Order ID":"ORD-100138",
+  "Order Date":"2024-02-06",
+  "Region":"Cairo",
+  "Product":"Headphones",
+  "Quantity":1,
+  "Revenue":1086.72
+ },
+ {
+  "Order ID":"ORD-100034",
+  "Order Date":"2023-04-19",
+  "Region":"GIZA",
+  "Product":"Smartwatch",
+  "Quantity":4,
+  "Revenue":15475.6
+ },
+ {
+  "Order ID":"ORD-100153",
+  "Order Date":"2023-01-30",
+  "Region":"Giza",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":10014.28
+ },
+ {
+  "Order ID":"ORD-100164",
+  "Order Date":"2023-03-02",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2025.83
+ },
+ {
+  "Order ID":"ORD-100114",
+  "Order Date":"2023-07-04",
+  "Region":"Upper Egypt",
+  "Product":"Air Fryer",
+  "Quantity":1,
+  "Revenue":2990.03
+ },
+ {
+  "Order ID":"ORD-100024",
+  "Order Date":"2024-08-26",
+  "Region":" Giza ",
+  "Product":"Air Fryer",
+  "Quantity":80,
+  "Revenue":227274.4
+ },
+ {
+  "Order ID":"ORD-100137",
+  "Order Date":"2024-04-07",
+  "Region":null,
+  "Product":"Jacket",
+  "Quantity":4,
+  "Revenue":7318.09
+ },
+ {
+  "Order ID":"ORD-100139",
+  "Order Date":"2023-03-26",
+  "Region":null,
+  "Product":"Laptop",
+  "Quantity":3,
+  "Revenue":72189.93
+ },
+ {
+  "Order ID":"ORD-100185",
+  "Order Date":"2024-07-05",
+  "Region":"Upper Egypt",
+  "Product":"Sneakers",
+  "Quantity":1,
+  "Revenue":1275.66
+ },
+ {
+  "Order ID":"ORD-100180",
+  "Order Date":"2024-11-22",
+  "Region":"Delta",
+  "Product":"Jacket",
+  "Quantity":3,
+  "Revenue":5374.48
+ },
+ {
+  "Order ID":"ORD-100030",
+  "Order Date":"2024-05-17",
+  "Region":"Alexandria",
+  "Product":"Smartwatch",
+  "Quantity":2,
+  "Revenue":8311.42
+ },
+ {
+  "Order ID":"ORD-100017",
+  "Order Date":"2024-12-30",
+  "Region":"Cairo",
+  "Product":"Blender",
+  "Quantity":5,
+  "Revenue":9317.0
+ },
+ {
+  "Order ID":"ORD-100067",
+  "Order Date":"2023-10-05",
+  "Region":"Giza",
+  "Product":"Hair Dryer",
+  "Quantity":2,
+  "Revenue":1819.51
+ },
+ {
+  "Order ID":"ORD-100083",
+  "Order Date":"2023-04-18",
+  "Region":"Alexandria",
+  "Product":"Laptop",
+  "Quantity":2,
+  "Revenue":45018.9
+ },
+ {
+  "Order ID":"ORD-100018",
+  "Order Date":"2024-08-25",
+  "Region":" Cairo ",
+  "Product":"Sneakers",
+  "Quantity":1,
+  "Revenue":1626.18
+ },
+ {
+  "Order ID":"ORD-100041",
+  "Order Date":"2023-04-27",
+  "Region":"cairo",
+  "Product":"Air Fryer",
+  "Quantity":3,
+  "Revenue":7956.17
+ },
+ {
+  "Order ID":"ORD-100074",
+  "Order Date":"2024-08-23",
+  "Region":"GIZA",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":8548.35
+ },
+ {
+  "Order ID":"ORD-100188",
+  "Order Date":"2024-08-22",
+  "Region":"Upper Egypt",
+  "Product":"Jacket",
+  "Quantity":5,
+  "Revenue":10244.9
+ },
+ {
+  "Order ID":"ORD-100149",
+  "Order Date":"2024-08-08",
+  "Region":"Delta",
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2025.14
+ },
+ {
+  "Order ID":"ORD-100017",
+  "Order Date":"2024-12-30",
+  "Region":"Cairo",
+  "Product":"Blender",
+  "Quantity":5,
+  "Revenue":9317.0
+ },
+ {
+  "Order ID":"ORD-100146",
+  "Order Date":"2024-04-21",
+  "Region":"alexandria",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":25666.69
+ },
+ {
+  "Order ID":"ORD-100164",
+  "Order Date":"2023-03-02",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2025.83
+ },
+ {
+  "Order ID":"ORD-100179",
+  "Order Date":"2023-12-24",
+  "Region":"delta",
+  "Product":"Smartwatch",
+  "Quantity":2,
+  "Revenue":7743.52
+ },
+ {
+  "Order ID":"ORD-100121",
+  "Order Date":"2024-07-15",
+  "Region":"ALEXANDRIA",
+  "Product":"Vacuum Cleaner",
+  "Quantity":2,
+  "Revenue":8639.93
+ },
+ {
+  "Order ID":"ORD-100028",
+  "Order Date":"2024-09-30",
+  "Region":"cairo",
+  "Product":"Air Fryer",
+  "Quantity":1,
+  "Revenue":2884.32
+ },
+ {
+  "Order ID":"ORD-100116",
+  "Order Date":"2023-08-20",
+  "Region":"Alexandria",
+  "Product":"Smartphone",
+  "Quantity":4,
+  "Revenue":37331.28
+ },
+ {
+  "Order ID":"ORD-100151",
+  "Order Date":"2024-11-07",
+  "Region":"UPPER EGYPT",
+  "Product":"Blender",
+  "Quantity":4,
+  "Revenue":7171.2
+ },
+ {
+  "Order ID":"ORD-100128",
+  "Order Date":"2023-08-27",
+  "Region":"Giza",
+  "Product":"Air Fryer",
+  "Quantity":4,
+  "Revenue":12798.6
+ },
+ {
+  "Order ID":"ORD-100132",
+  "Order Date":"2023-04-28",
+  "Region":"delta",
+  "Product":"Smartwatch",
+  "Quantity":4,
+  "Revenue":16052.8
+ },
+ {
+  "Order ID":"ORD-100113",
+  "Order Date":"2023-01-29",
+  "Region":" Cairo ",
+  "Product":"Smartphone",
+  "Quantity":3,
+  "Revenue":28455.99
+ },
+ {
+  "Order ID":"ORD-100000",
+  "Order Date":"2024-02-26",
+  "Region":"Giza",
+  "Product":"Smartwatch",
+  "Quantity":3,
+  "Revenue":11124.6
+ },
+ {
+  "Order ID":"ORD-100123",
+  "Order Date":"2023-09-27",
+  "Region":"Cairo",
+  "Product":"Blender",
+  "Quantity":4,
+  "Revenue":7241.7
+ },
+ {
+  "Order ID":"ORD-100132",
+  "Order Date":"2023-04-28",
+  "Region":"delta",
+  "Product":"Smartwatch",
+  "Quantity":4,
+  "Revenue":16052.8
+ },
+ {
+  "Order ID":"ORD-100055",
+  "Order Date":"2024-01-06",
+  "Region":"Delta",
+  "Product":"Jacket",
+  "Quantity":2,
+  "Revenue":4144.09
+ },
+ {
+  "Order ID":"ORD-100191",
+  "Order Date":"2023-12-02",
+  "Region":"Cairo",
+  "Product":"Jacket",
+  "Quantity":1,
+  "Revenue":2017.07
+ },
+ {
+  "Order ID":"ORD-100188",
+  "Order Date":"2024-08-22",
+  "Region":"Upper Egypt",
+  "Product":"Jacket",
+  "Quantity":5,
+  "Revenue":10244.9
+ },
+ {
+  "Order ID":"ORD-100005",
+  "Order Date":"2024-03-21",
+  "Region":"Cairo",
+  "Product":"Smartphone",
+  "Quantity":2,
+  "Revenue":18101.52
+ },
+ {
+  "Order ID":"ORD-100088",
+  "Order Date":"2024-06-25",
+  "Region":"Upper Egypt",
+  "Product":"Smartphone",
+  "Quantity":3,
+  "Revenue":28232.7
+ },
+ {
+  "Order ID":"ORD-100181",
+  "Order Date":"2023-01-06",
+  "Region":"Cairo",
+  "Product":"Sneakers",
+  "Quantity":1,
+  "Revenue":1645.55
+ },
+ {
+  "Order ID":"ORD-100108",
+  "Order Date":"2023-12-09",
+  "Region":"Giza",
+  "Product":"Air Fryer",
+  "Quantity":4,
+  "Revenue":11437.6
+ },
+ {
+  "Order ID":"ORD-100107",
+  "Order Date":"2023-11-03",
+  "Region":null,
+  "Product":"Headphones",
+  "Quantity":160,
+  "Revenue":189219.2
+ },
+ {
+  "Order ID":"ORD-100007",
+  "Order Date":"2023-11-29",
+  "Region":null,
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1245.85
+ },
+ {
+  "Order ID":"ORD-100124",
+  "Order Date":"2023-11-20",
+  "Region":"Upper Egypt",
+  "Product":"Smartwatch",
+  "Quantity":5,
+  "Revenue":18040.95
+ },
+ {
+  "Order ID":"ORD-100010",
+  "Order Date":"2024-05-30",
+  "Region":"Alexandria",
+  "Product":"Laptop",
+  "Quantity":2,
+  "Revenue":42983.59
+ },
+ {
+  "Order ID":"ORD-100117",
+  "Order Date":"2023-01-17",
+  "Region":"Alexandria",
+  "Product":"Smartphone",
+  "Quantity":2,
+  "Revenue":18796.86
+ },
+ {
+  "Order ID":"ORD-100058",
+  "Order Date":"2023-05-19",
+  "Region":"alexandria",
+  "Product":"Blender",
+  "Quantity":1,
+  "Revenue":1542.04
+ },
+ {
+  "Order ID":"ORD-100192",
+  "Order Date":"2024-12-02",
+  "Region":"Giza",
+  "Product":"Headphones",
+  "Quantity":3,
+  "Revenue":3282.5
+ },
+ {
+  "Order ID":"ORD-100060",
+  "Order Date":"2023-04-28",
+  "Region":"Alexandria",
+  "Product":"Blender",
+  "Quantity":5,
+  "Revenue":9733.85
+ },
+ {
+  "Order ID":"ORD-100136",
+  "Order Date":"2024-02-27",
+  "Region":"Upper Egypt",
+  "Product":"Headphones",
+  "Quantity":3,
+  "Revenue":3754.35
+ },
+ {
+  "Order ID":"ORD-100064",
+  "Order Date":"2024-10-26",
+  "Region":"Giza",
+  "Product":"Jacket",
+  "Quantity":5,
+  "Revenue":10380.51
+ },
+ {
+  "Order ID":"ORD-100021",
+  "Order Date":"2024-11-06",
+  "Region":"Delta",
+  "Product":"Smartwatch",
+  "Quantity":6,
+  "Revenue":19192.32
+ },
+ {
+  "Order ID":"ORD-100015",
+  "Order Date":"2024-07-28",
+  "Region":"giza",
+  "Product":"Perfume",
+  "Quantity":2,
+  "Revenue":2295.16
+ },
+ {
+  "Order ID":"ORD-100175",
+  "Order Date":"2023-08-16",
+  "Region":" Alexandria ",
+  "Product":"Blender",
+  "Quantity":2,
+  "Revenue":3218.62
+ },
+ {
+  "Order ID":"ORD-100062",
+  "Order Date":"2023-09-18",
+  "Region":" Delta ",
+  "Product":"Smartphone",
+  "Quantity":3,
+  "Revenue":26544.78
+ },
+ {
+  "Order ID":"ORD-100020",
+  "Order Date":"2024-11-23",
+  "Region":"Cairo",
+  "Product":"Smartphone",
+  "Quantity":6,
+  "Revenue":50332.21
+ },
+ {
+  "Order ID":"ORD-100130",
+  "Order Date":"2023-06-16",
+  "Region":"cairo",
+  "Product":"Headphones",
+  "Quantity":4,
+  "Revenue":4989.6
+ },
+ {
+  "Order ID":"ORD-100174",
+  "Order Date":"2024-11-16",
+  "Region":"Giza",
+  "Product":"Smartwatch",
+  "Quantity":1,
+  "Revenue":3288.35
+ },
+ {
+  "Order ID":"ORD-100023",
+  "Order Date":"2023-03-13",
+  "Region":" Alexandria ",
+  "Product":"Smartphone",
+  "Quantity":4,
+  "Revenue":40042.32
+ },
+ {
+  "Order ID":"ORD-100085",
+  "Order Date":"2023-01-19",
+  "Region":"cairo",
+  "Product":"Vacuum Cleaner",
+  "Quantity":2,
+  "Revenue":9259.25
+ },
+ {
+  "Order ID":"ORD-100092",
+  "Order Date":"2023-08-10",
+  "Region":"Delta",
+  "Product":"Jacket",
+  "Quantity":1,
+  "Revenue":2136.62
+ },
+ {
+  "Order ID":"ORD-100075",
+  "Order Date":"2023-10-20",
+  "Region":null,
+  "Product":"Backpack",
+  "Quantity":2,
+  "Revenue":1818.88
+ },
+ {
+  "Order ID":"ORD-100043",
+  "Order Date":"2023-01-04",
+  "Region":"Alexandria",
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":5068.63
+ },
+ {
+  "Order ID":"ORD-100053",
+  "Order Date":"2024-09-24",
+  "Region":"delta",
+  "Product":"Perfume",
+  "Quantity":40,
+  "Revenue":50632.0
+ },
+ {
+  "Order ID":"ORD-100087",
+  "Order Date":"2024-05-25",
+  "Region":"cairo",
+  "Product":"Backpack",
+  "Quantity":4,
+  "Revenue":3184.59
+ },
+ {
+  "Order ID":"ORD-100099",
+  "Order Date":"2024-05-06",
+  "Region":"Cairo",
+  "Product":"Laptop",
+  "Quantity":80,
+  "Revenue":1915953.6000000001
+ },
+ {
+  "Order ID":"ORD-100050",
+  "Order Date":"2024-10-11",
+  "Region":"Alexandria",
+  "Product":"Sneakers",
+  "Quantity":3,
+  "Revenue":5186.37
+ },
+ {
+  "Order ID":"ORD-100096",
+  "Order Date":"2023-09-15",
+  "Region":"Cairo",
+  "Product":"Sneakers",
+  "Quantity":1,
+  "Revenue":1399.85
+ },
+ {
+  "Order ID":"ORD-100044",
+  "Order Date":"2024-09-12",
+  "Region":"Cairo",
+  "Product":"Headphones",
+  "Quantity":1,
+  "Revenue":1013.16
+ },
+ {
+  "Order ID":"ORD-100170",
+  "Order Date":"2024-05-26",
+  "Region":"Upper Egypt",
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2231.73
+ },
+ {
+  "Order ID":"ORD-100026",
+  "Order Date":"2023-06-05",
+  "Region":"Upper Egypt",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":8986.62
+ },
+ {
+  "Order ID":"ORD-100000",
+  "Order Date":"2024-02-26",
+  "Region":"Giza",
+  "Product":"Smartwatch",
+  "Quantity":3,
+  "Revenue":11124.6
+ },
+ {
+  "Order ID":"ORD-100007",
+  "Order Date":"2023-11-29",
+  "Region":null,
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1245.85
+ },
+ {
+  "Order ID":"ORD-100125",
+  "Order Date":"2023-09-29",
+  "Region":"Upper Egypt",
+  "Product":"Air Fryer",
+  "Quantity":3,
+  "Revenue":9020.34
+ },
+ {
+  "Order ID":"ORD-100094",
+  "Order Date":"2023-03-29",
+  "Region":null,
+  "Product":"Perfume",
+  "Quantity":1,
+  "Revenue":1236.15
+ },
+ {
+  "Order ID":"ORD-100198",
+  "Order Date":"2024-06-20",
+  "Region":"CAIRO",
+  "Product":"Vacuum Cleaner",
+  "Quantity":1,
+  "Revenue":4596.9
+ },
+ {
+  "Order ID":"ORD-100168",
+  "Order Date":"2024-11-12",
+  "Region":"Cairo",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":22315.67
+ },
+ {
+  "Order ID":"ORD-100006",
+  "Order Date":"2023-12-02",
+  "Region":"Upper Egypt",
+  "Product":"Hair Dryer",
+  "Quantity":1,
+  "Revenue":1193.07
+ },
+ {
+  "Order ID":"ORD-100131",
+  "Order Date":"2024-01-10",
+  "Region":"Upper Egypt",
+  "Product":"Blender",
+  "Quantity":1,
+  "Revenue":1703.93
+ },
+ {
+  "Order ID":"ORD-100019",
+  "Order Date":"2024-07-26",
+  "Region":"Cairo",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":9247.09
+ },
+ {
+  "Order ID":"ORD-100178",
+  "Order Date":"2023-03-10",
+  "Region":"Delta",
+  "Product":"Vacuum Cleaner",
+  "Quantity":5,
+  "Revenue":24932.55
+ },
+ {
+  "Order ID":"ORD-100190",
+  "Order Date":"2023-09-11",
+  "Region":"Cairo",
+  "Product":"Smartphone",
+  "Quantity":1,
+  "Revenue":9009.47
+ },
+ {
+  "Order ID":"ORD-100004",
+  "Order Date":"2023-04-04",
+  "Region":"cairo",
+  "Product":"Backpack",
+  "Quantity":4,
+  "Revenue":3383.72
+ },
+ {
+  "Order ID":"ORD-100002",
+  "Order Date":"2024-12-19",
+  "Region":"cairo",
+  "Product":"Headphones",
+  "Quantity":2,
+  "Revenue":2282.1
+ },
+ {
+  "Order ID":"ORD-100111",
+  "Order Date":"2024-10-06",
+  "Region":"alexandria",
+  "Product":"Laptop",
+  "Quantity":1,
+  "Revenue":21341.22
+ }
+]
