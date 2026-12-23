@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
+# user uploads / outputs
+outputs/
+*_cleaned.csv
+*_report.html
+!docs/sample_report.html
