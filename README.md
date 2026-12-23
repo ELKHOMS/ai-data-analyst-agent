@@ -2,6 +2,8 @@
 
 Upload a CSV, Excel or JSON file and get an analyst's first pass in seconds: data types, data quality score, a transparent cleaning pipeline, automatic charts, trends, anomalies and plain-English insights. Then **ask questions in plain English** ("Top 5 products by revenue in 2024") and get an answer, a chart and the exact SQL that produced it.
 
+**Live demo:** https://elkhoms-ai-data-analyst.streamlit.app (upload your own file or try the built-in sample datasets; if the app is asleep, click the wake-up button and wait about a minute)
+
 Everything runs locally. There is **no paid AI API**: questions are understood by a rule-based parser and answered by real SQL queries (DuckDB) on your data, so every number can be checked.
 
 ![tests](https://github.com/ELKHOMS/ai-data-analyst-agent/actions/workflows/tests.yml/badge.svg)
