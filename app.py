@@ -41,7 +41,7 @@ st.set_page_config(page_title="AI Data Analyst Agent", page_icon="📊", layout=
 st.markdown(
     """
 <style>
-.block-container{padding-top:1.6rem}
+.block-container{padding-top:4.5rem}
 .kpi{background:linear-gradient(135deg,#eff6ff,#f8fafc);border:1px solid #dbeafe;border-radius:14px;padding:14px 18px}
 .kpi .v{font-size:1.55rem;font-weight:700;color:#1d4ed8;line-height:1.2}
 .kpi .l{font-size:.85rem;color:#475569}
