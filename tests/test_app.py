@@ -40,3 +40,14 @@ def test_chat_question_answers(at):
 def test_raw_mode(at):
     at.toggle[0].set_value(False).run()
     assert not at.exception
+
+
+def test_report_button_and_example_question(at):
+    report_btn = next(b for b in at.button if b.label == "Build the full HTML report")
+    report_btn.click().run()
+    assert not at.exception
+    assert any("Report ready" in s.value for s in at.success)
+    example = next(b for b in at.button if b.label.startswith("Total revenue by"))
+    example.click().run()
+    assert not at.exception
+    assert any("Total revenue by" in m.value and "highest" in m.value for m in at.markdown)

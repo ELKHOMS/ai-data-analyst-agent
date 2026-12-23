@@ -107,7 +107,7 @@ ai-data-analyst-agent/
 │   └── __main__.py         # command-line interface
 ├── data/                   # sample datasets (see below)
 ├── scripts/                # sample-data generator, README image renderer
-├── tests/                  # 51 unit + integration tests
+├── tests/                  # 52 unit + integration tests
 └── docs/                   # images and a sample report
 ```
 
@@ -163,7 +163,7 @@ pip install -r requirements-dev.txt
 pytest -q
 ```
 
-51 tests:
+52 tests:
 
 - **Unit tests** for loading (encodings, delimiters, Excel, JSON shapes, error messages), type inference, the quality score, every cleaning step, outliers, anomalies, trend detection, correlations, chart building and reports.
 - **Answer-correctness tests**: each question type is answered by the agent and compared with the same calculation in pandas (totals by group, top-N, filters, year filters, counts, distinct counts, shares, correlations), on two datasets.
