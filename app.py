@@ -175,11 +175,11 @@ with tabs[0]:
         counts.columns = ["type", "columns"]
         fig = px.pie(counts, names="type", values="columns", hole=0.5)
         fig.update_layout(margin=dict(l=0, r=0, t=10, b=0), height=260, legend=dict(orientation="h"))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     st.subheader("Columns")
-    st.dataframe(profile.summary_table(), use_container_width=True, hide_index=True)
+    st.dataframe(profile.summary_table(), width="stretch", hide_index=True)
     st.subheader("Preview")
-    st.dataframe(df.head(200), use_container_width=True)
+    st.dataframe(df.head(200), width="stretch")
 
 # ------------------------------------------------------------- data quality
 with tabs[1]:
@@ -202,7 +202,7 @@ with tabs[1]:
         else:
             st.plotly_chart(
                 px.bar(miss, x="column", y="missing_%", text="missing").update_layout(height=320),
-                use_container_width=True,
+                width="stretch",
             )
     with b:
         st.subheader("Cleaning log")
@@ -211,16 +211,14 @@ with tabs[1]:
         elif not clean_log.steps:
             st.success("Nothing needed cleaning.")
         else:
-            st.dataframe(clean_log.to_frame(), use_container_width=True, hide_index=True)
+            st.dataframe(clean_log.to_frame(), width="stretch", hide_index=True)
     st.subheader("Outliers (IQR rule)")
     num_cols = profile.columns_of(NUMERIC)
     if num_cols:
-        st.dataframe(outlier_summary(df, num_cols), use_container_width=True, hide_index=True)
+        st.dataframe(outlier_summary(df, num_cols), width="stretch", hide_index=True)
     if raw_profile.duplicate_rows:
         with st.expander(f"Show the {raw_profile.duplicate_rows} duplicate rows in the raw data"):
-            st.dataframe(
-                df_raw[df_raw.duplicated(keep=False)].sort_values(list(df_raw.columns[:2])), use_container_width=True
-            )
+            st.dataframe(df_raw[df_raw.duplicated(keep=False)].sort_values(list(df_raw.columns[:2])), width="stretch")
 
 # ------------------------------------------------------------------ explore
 with tabs[2]:
@@ -232,7 +230,7 @@ with tabs[2]:
     for i, spec in enumerate(specs):
         with cols[i % 2]:
             try:
-                st.plotly_chart(build(df, spec), use_container_width=True, key=f"rec{i}")
+                st.plotly_chart(build(df, spec), width="stretch", key=f"rec{i}")
                 st.caption(f"Why: {spec.reason}")
             except Exception as exc:
                 st.warning(f"Could not draw '{spec.title}': {exc}")
@@ -285,7 +283,7 @@ with tabs[2]:
             spec = None
             st.info("This dataset doesn't have the column types this chart needs.")
         if spec:
-            st.plotly_chart(build(df, spec), use_container_width=True, key="custom")
+            st.plotly_chart(build(df, spec), width="stretch", key="custom")
     except Exception as exc:
         st.error(f"Could not draw the chart: {exc}")
 
@@ -295,11 +293,11 @@ with tabs[2]:
         corr = correlation_matrix(df, num, method)
         st.plotly_chart(
             px.imshow(corr.round(2), text_auto=True, color_continuous_scale="RdBu_r", zmin=-1, zmax=1),
-            use_container_width=True,
+            width="stretch",
         )
         strong = strong_correlations(corr, 0.5)
         if not strong.empty:
-            st.dataframe(strong, use_container_width=True, hide_index=True)
+            st.dataframe(strong, width="stretch", hide_index=True)
 
 # --------------------------------------------------------- trends/anomalies
 with tabs[3]:
@@ -330,7 +328,7 @@ with tabs[3]:
                 name="linear trend",
                 line=dict(dash="dash"),
             )
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
             st.caption(
                 "The trend is a least-squares line over the period totals. p < 0.05 means the slope is unlikely to be chance."
             )
@@ -347,11 +345,11 @@ with tabs[3]:
                 st.info("Need at least 30 complete rows to look for anomalies.")
             else:
                 st.write(f"**{len(anomalies)}** rows look unusual when these columns are combined:")
-                st.dataframe(anomalies.head(100), use_container_width=True)
+                st.dataframe(anomalies.head(100), width="stretch")
         col = st.selectbox("Outliers in one column (IQR rule)", num)
         mask = iqr_outliers(df[col])
         fig = px.box(df, y=col, points="outliers")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.caption(f"{int(mask.sum())} values outside 1.5 × IQR.")
 
 # ------------------------------------------------------------- ask your data
@@ -368,7 +366,7 @@ with tabs[4]:
     ex_cols = st.columns(min(4, len(ex)) or 1)
     clicked = None
     for i, e in enumerate(ex[:8]):
-        if ex_cols[i % len(ex_cols)].button(e, key=f"ex{i}", use_container_width=True):
+        if ex_cols[i % len(ex_cols)].button(e, key=f"ex{i}", width="stretch"):
             clicked = e
     for turn in st.session_state[history_key]:
         with st.chat_message("user"):
@@ -377,9 +375,9 @@ with tabs[4]:
             res = turn["r"]
             st.markdown(res.answer)
             if res.figure is not None:
-                st.plotly_chart(res.figure, use_container_width=True, key=f"fig{id(res)}")
+                st.plotly_chart(res.figure, width="stretch", key=f"fig{id(res)}")
             if res.table is not None:
-                st.dataframe(res.table, use_container_width=True, hide_index=True)
+                st.dataframe(res.table, width="stretch", hide_index=True)
             if res.sql:
                 with st.expander("SQL"):
                     st.code(res.sql, language="sql")
@@ -398,7 +396,7 @@ with tabs[5]:
         df.to_csv(index=False).encode("utf-8"),
         file_name=f"{ds_name}_cleaned.csv",
         mime="text/csv",
-        use_container_width=True,
+        width="stretch",
     )
     buf = io.BytesIO()
     with pd.ExcelWriter(buf, engine="openpyxl") as xw:
@@ -411,13 +409,13 @@ with tabs[5]:
         buf.getvalue(),
         file_name=f"{ds_name}_analysis.xlsx",
         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-        use_container_width=True,
+        width="stretch",
     )
     c.download_button(
         "⬇️ Summary (Markdown)",
         build_markdown_summary(profile, insights, ds_name),
         file_name=f"{ds_name}_summary.md",
-        use_container_width=True,
+        width="stretch",
     )
     st.write("")
     if st.button("Build the full HTML report", type="primary"):

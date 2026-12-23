@@ -788,9 +788,10 @@ class DataAnalystAgent:
                 continue
             if e.startswith("Monthly") and not self.parser.datetime:
                 continue
-            out.append(
-                e.format(num=num[0] if num else "", num2=num[1] if len(num) > 1 else "", cat=cat[0] if cat else "")
-            )
+            c = cat[0] if cat else ""
+            if c and ("Top 5" in e or "unique" in e) and not c.endswith("s"):
+                c = _plural_variants(c)[0]  # "Top 5 products", "How many unique products?"
+            out.append(e.format(num=num[0] if num else "", num2=num[1] if len(num) > 1 else "", cat=c))
         return out
 
     def run_sql(self, sql: str) -> pd.DataFrame:
